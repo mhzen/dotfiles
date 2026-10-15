@@ -1,0 +1,3 @@
+- Install [Lenovo Legion Toolkit](https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit)
+- Underclock GPU using "Overclock GPU" Setting
+  - Mine own value (don't copy!): Core Frequency Offset +122 Mhz, Voltage Cap 802 mV
