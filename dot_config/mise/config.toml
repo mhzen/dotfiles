@@ -1,4 +1,5 @@
 [tools]
+antigravity-cli = "latest"
 eza = "latest"
 fd = "latest"
 fzf = "latest"

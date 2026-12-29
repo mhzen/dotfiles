@@ -1,3 +1,7 @@
 README.md
 images/
 includes/
+{{- if ne .chezmoi.os "windows" }}
+AppData/
+Documents/
+{{- end }}

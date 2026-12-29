@@ -1,18 +1,18 @@
 [user]
 	email = {{ .email }}
-	name = {{ env "USERNAME" }}
-{{- if eq .chezmoi.os "linux"}}
-	signingkey = {{ .chezmoi.homeDir -}}/.ssh/github.pub
-{{- else if eq .chezmoi.os "windows"}}
-	signingkey = {{ .chezmoi.homeDir -}}/.ssh/windowsloq.pub
-{{ end -}}
+	name = {{ .chezmoi.username }}
+{{- if eq .chezmoi.os "linux" }}
+	signingkey = {{ .chezmoi.homeDir }}/.ssh/github.pub
+{{- else if eq .chezmoi.os "windows" }}
+	signingkey = {{ .chezmoi.homeDir }}/.ssh/windowsloq.pub
+{{- end }}
 [gpg]
 	format = ssh
 [commit]
 	gpgsign = true
-{{ if eq .chezmoi.os "windows" -}}
+{{- if eq .chezmoi.os "windows" }}
 [core]
-        sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
+	sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
 [windows]
-        appendAtomically = false
-{{ end -}}
+	appendAtomically = false
+{{- end }}
